@@ -33,7 +33,7 @@ Biometrie
 | k1\_angle | float | ° | 101 |
 | k2 | float | Dpt | 41 |
 | k2\_angle | float | ° | 21 |
-| k\_measure | string | Class: <br> - mm <br> - Dpt | -  |
+| k\_measure | string | Class: <br> - mm <br> - Dpt | mm  |
 | cct | float | µm | 550 |
 | axial\_length | float | mm | 23,22 |
 | acd | float | mm | 3,5 |
