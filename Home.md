@@ -4,5 +4,7 @@ The field of ophthalmology is a technical subject with specialised examinations 
 
 <br> In practice, Latin designations are used for the left (oculus sinister, OS) and right (oculus dexter, OD).
 
+These informations which are provided are under continous development. 
+
 
 ![database schema](https://github.com/poschkampanalytics/ophthaldb/blob/main/wiki_images/ophthalmology_db_schema_white.png)
