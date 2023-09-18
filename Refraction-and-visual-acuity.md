@@ -1,6 +1,4 @@
-# Refraction and visual acuity
-
-## diagnostic procedure
+# diagnostic procedure
 
 Refraction in ophthalmology deals with the measurement of the refractive index of optical media of the eye to the axial length of the eye (Grehn 2019, pp. 46-50). It is performed to correct refractive errors using lenses to produce a sharp image on the retina. The result of the refraction are values (in diopters) for spherical and toric deviation as well as an angle for toric deviation, which can be used to make spectacles. A distinction is made between objective (without patient feedback, e.g. autorefractometer, skiascopy) and subjective methods (with patient feedback). The subjective measurement can be carried out for each eye at near and distance, although distance ist the standard method.
 
@@ -8,7 +6,7 @@ The visual acuity (corresponds to the visual acuity, in this case as so-called "
 
 The visual acuity is given together with the determined refraction. The data type of the visual acuity should be specified as a string. In practice, information such as "counting fingers", "light perception" (=lux) or "no light perception" (=nulla lux) is given as visual acuity if it can no longer be recorded with visual acuity charts.
 
-## devices (examples)
+# devices (examples)
 
 Autorefractometer
 
@@ -16,7 +14,8 @@ Autorefractometer
 | --- | --- | --- |
 | Nidek | Stand-alone-Device | - printout |
 
-### format
+
+# format
 
 | variable | data type | unit | example |
 | --- | --- | --- | --- |
