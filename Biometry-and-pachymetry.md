@@ -1,6 +1,4 @@
-## Biometry and pachymetry
-
-### Explanation of the diagnostic procedure
+# Explanation of the diagnostic procedure
 
 Biometry is used to measure the eye and determine its optical properties. In practice, this is often done in preparation for cataract surgery. The eye measurements are used to calculate which artificial lens will be implanted in the eye during surgery.
 
@@ -8,9 +6,9 @@ The axial length of the eye (axial_length), the thickness of the cornea (CCT, ce
 
 The measurement of the diameter of the eye can also be done by ultrasound examination. The measurement procedure that determines the corneal thickness is called pachymetry and can be carried out by several devices (Grehn 2019, p. 149).
 
-### devices (example)
+# devices (example)
 
-Biometrie
+## Biometrie
 
 | Hersteller | Gerät (Beispiel) | Software | Dateiformat |
 | --- | --- | --- | --- |
@@ -21,7 +19,7 @@ Biometrie
 | Zeiss | IOL-Master | -Stand-Alone-Device <br> -Verbindung zu Zeiss Forum möglich | -pdf |
 | Ziemer | Galilei | Stand-Alone-Device | -pdf |
 
-### format
+# format
 
 | Variable | datatype | unit | example |
 | --- | --- | --- | --- |
