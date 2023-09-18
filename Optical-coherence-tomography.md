@@ -1,13 +1,11 @@
-## Optical coherence tomography
-
-### diagnostic procedure
+# diagnostic procedure
 
 Optical coherence tomography (OCT) is a cross-sectional imaging technique that uses lasers to measure the absorption of optical media. This is used as standard to visualise layers of the retina. With the help of special optics, it is also possible to visualise the cornea, for example (anterior segment OCT). Different imaging modalities are distinguished. It is possible to take images of the optic nerve head (optic disc OCT) and the point of sharpest vision (macular OCT).
 
 The file formats of the examination are specially developed and vary depending on the manufacturer. However, the special formats can be transformed into a DICOM format.
 
 
-### devices (examples)
+# devices (examples)
 
 | manufacturer | device (example) | software | data format |
 | --- | --- | --- | --- |
@@ -15,9 +13,9 @@ The file formats of the examination are specially developed and vary depending o
 | TopCon | Triton | IMAGEnet | -fds <br> -fda <br> -DICOM |
 | Zeiss | ZirrusElite | Zeiss Calypso -| DICOM |
 
-### format
+# format
 
-OCT image database (oct_file)
+## OCT image database (oct_file)
 
 | variable | data type | unit | example |
 | --- | --- | --- | --- |
@@ -29,7 +27,7 @@ OCT image database (oct_file)
 | file\_name | String | -  | "3492948_94848.dcm" |
 | file | Dicom | - |  3492948_94848.dcm |
 
-OCT findings (oct finding)
+## OCT findings (oct finding)
 
 | variable | data type | unit | example |
 | --- | --- | --- | --- |
